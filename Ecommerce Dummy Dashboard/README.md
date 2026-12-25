@@ -6,7 +6,7 @@
 
 Proyek analisis penjualan dari data mentah hingga dashboard interaktif: pembersihan data, penggabungan tabel, analisis dengan PivotTable, dan visualisasi.
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.gif)
 
 ---
 

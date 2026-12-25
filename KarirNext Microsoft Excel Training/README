@@ -1,1 +1,106 @@
+# My Excel Portfolio
 
+Halo! Saya **Rahmad Azmy Rizkiyansyah Dalimunthe** (Azmy). Repository ini berisi hasil belajar saya di **Intensive Bootcamp Sertifikasi MS. Excel Specialist Batch 8** oleh KarirNex.
+
+| Keterangan | Detail |
+|---|---|
+| Tanggal | 2 – 15 Juni 2026 |
+| Jam belajar | 10 jam |
+| Mini project | 5 jam |
+| Hasil utama | Sertifikat berpredikat dan mini project |
+
+## Sales Dashboard
+
+![Demo dashboard](assets/dashboard.gif)
+
+Dashboard interaktif penjualan toko fashion tahun 2025, dengan slicer (Platform, Order Status, Payment Method) dan timeline (Order Date).
+
+| KPI | Nilai |
+|---|---|
+| Net Sales | Rp6.975.804.400 |
+| Quantity (semua status) | 26.453 item |
+| Rata-rata rating | 2,969 |
+| Shipping Fee | Rp358 juta |
+
+**Insight**
+- Toko Fashion App adalah platform dengan penjualan terbesar (sekitar Rp2,46 miliar).
+- Jakarta adalah kota dengan penjualan tertinggi (Rp338,9 juta).
+- Gamis adalah produk dengan net sales tertinggi.
+- Penjualan tertinggi terjadi pada Oktober, disusul Juni.
+- Sekitar 13,9% quantity berstatus Returned, dengan proporsi yang hampir sama pada COD dan non-COD.
+
+## Otomatisasi VBA
+
+![Demo VBA](assets/vba.gif)
+
+- Macro `GenerateSummary` membuat Executive Summary berdasarkan bulan yang dipilih dari dropdown, lalu mewarnai KPI sesuai kategori performa.
+- Macro **Text to Columns** memisahkan data berpemisah `;` ([lihat kode](Project%201%20%3A%20KarirNext%20Assignment/VBA%20Code)).
+
+## Dataset
+
+Data dummy penjualan fashion 2025: 15.000 baris transaksi (order, pelanggan, produk, harga, diskon, pembayaran, status, platform, rating).
+
+[Unduh dataset](Project%201%20%3A%20KarirNext%20Assignment/DummyDataExcel_Fashion_2025.xlsx)
+
+## Isi Latihan
+
+### Day 1: Rumus Dasar dan PivotTable
+File: [Latihan_Day1.xlsx](Project%201%20%3A%20KarirNext%20Assignment/Latihan_Day1.xlsx)
+
+| Sheet | Isi |
+|---|---|
+| `Data` | Data transaksi penjualan |
+| `Status`, `Referensi Harga` | Tabel referensi |
+| `Penugasan_1` | Analisis ukuran, produk, platform, material, dan status memakai PivotTable, AVERAGEIFS, SUMIFS, COUNTA + UNIQUE |
+
+### Day 2: Fungsi Logika
+File: [Latihan_Day2.xlsx](Project%201%20%3A%20KarirNext%20Assignment/Latihan_Day2.xlsx)
+
+| Sheet | Isi |
+|---|---|
+| `Data` | Data dengan kolom hasil IF, OR, dan IF bertingkat |
+| `Penugasan_1` | Lanjutan tugas Day 1 |
+| `Penugasan_2` | Kategori harga Tier 1–5 (IFS) dan hitung baris dengan kondisi AND |
+
+### Day 3: Lookup, Validasi, dan Agregasi
+File: [Latihan_Day3.xlsx](Project%201%20%3A%20KarirNext%20Assignment/Latihan_Day3.xlsx)
+
+| Sheet | Isi |
+|---|---|
+| `Latihan`, `Latihan D3` | SUMIFS, AVERAGEIFS, COUNTIFS |
+| `Latihan Lookup` | VLOOKUP dan HLOOKUP |
+| `Latihan Validation` | Data Validation (dropdown dan rentang angka) |
+| `Latihan Text to Columns` | Memisahkan data gabungan menjadi beberapa kolom |
+| `Latihan Pivot`, `Latihan Pivot Chart` | Soal latihan PivotTable dan PivotChart |
+| `Skenario Lanjutan` | Materi Relationships, Calculated Column, dan Grouping |
+
+### Day 4: PivotTable, PivotChart, dan Slicer
+File: [Latihan_Day4.xlsx](Project%201%20%3A%20KarirNext%20Assignment/Latihan_Day4.xlsx)
+
+Berisi materi Day 3, ditambah sheet `Latihan D4`: penjualan per platform, gender, bulan, dan metode pembayaran, dengan PivotChart, Slicer kota, dan INDEX MATCH.
+
+### Day 5: Sales Dashboard
+File: [Latihan_Day5_Pivot___Dashboard.xlsx](Project%201%20%3A%20KarirNext%20Assignment/Latihan_Day5_Pivot___Dashboard.xlsx)
+
+| Sheet | Isi |
+|---|---|
+| `Pivot Latihan P5` | PivotTable sumber grafik dan KPI (GETPIVOTDATA) |
+| `Sheet1` | Dashboard: 4 KPI, 5 grafik, 3 slicer, dan 1 timeline |
+
+### Day 6: Studi Kasus VBA
+File: [Latihan_Day6_Case_Study_VBA.xlsm](Project%201%20%3A%20KarirNext%20Assignment/Latihan_Day6_Case_Study_VBA.xlsm)
+
+| Sheet | Isi |
+|---|---|
+| `Sales Jan` | Data latihan Record Macro |
+| `Sales 2025` | Data satu tahun untuk menguji macro |
+| `Narrative Analytics` | Dropdown bulan, KPI, dan tombol Executive Summary |
+
+> Aktifkan macro (Enable Content) untuk menjalankan file `.xlsm`.
+
+## Skill
+
+- **Dasar:** shortcut, worksheet dan workbook, referensi relatif dan absolut
+- **Formula:** SUM, AVERAGE, COUNT, ROUND, IF, VLOOKUP, INDEX MATCH, CONCAT, TEXT, fungsi tanggal, persentase, SUMIFS, COUNTIFS, AVERAGEIFS
+- **Analisis dan visualisasi:** PivotTable, PivotChart, grafik, slicer, dashboard
+- **Lainnya:** Data Validation, Macro VBA

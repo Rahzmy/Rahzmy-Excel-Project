@@ -21,7 +21,7 @@ Mini project Bootcamp MS. Excel Specialist Batch 8 (KarirNex, Juni 2026).
 - **Teknik:** SUMIFS, INDEX MATCH, PivotTable, Slicer, Timeline, VBA
 - **Sorotan:** net sales Rp6,98 miliar, dengan Toko Fashion App sebagai platform terbesar
 
-### 2. [Sales Performance Dashboard](Ecommerce Dummy Dashboard/)
+### 2. [Sales Performance Dashboard](https://github.com/Rahzmy/Rahzmy-Excel-Project/tree/2a741ced6cf89ce076c8b9bac80d4ff75d381d84/Ecommerce%20Dummy%20Dashboard))
 
 Proyek dari data mentah hingga dashboard, termasuk dokumentasi pembersihan data.
 

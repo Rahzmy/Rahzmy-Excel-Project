@@ -12,7 +12,7 @@ Kumpulan proyek analisis data dengan Microsoft Excel: pembersihan data, analisis
 
 ## Proyek
 
-### 1. [(Project-1-KarirNex-Bootcamp/)](https://github.com/Rahzmy/Rahzmy-Excel-Project/tree/339940f84d657d9b0f3975fd9ad6ca1b8c3270d0/KarirNext%20Microsoft%20Excel%20Training)
+### 1. [(Project-1-KarirNex-Bootcamp/)](https://github.com/Rahzmy/Rahzmy-Excel-Project/tree/339940f84d657d9b0f3975fd9ad6ca1b8c3270d0/KarirNext%20Microsoft%20Excel%20Training))
 
 Mini project Bootcamp MS. Excel Specialist Batch 8 (KarirNex, Juni 2026).
 

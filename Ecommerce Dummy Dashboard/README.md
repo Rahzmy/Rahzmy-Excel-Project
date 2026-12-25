@@ -2,7 +2,7 @@
 
 Proyek analisis penjualan dengan data dummy: dari data mentah, pembersihan data, PivotTable, sampai dashboard interaktif.
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.gif)
 
 ## Alur Data
 `orders` + `customers` + `products` → `masterdata` → `pivot` → `dashboard`
